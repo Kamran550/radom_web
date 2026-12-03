@@ -9,7 +9,7 @@ import "./footer.css"
 const contactInfo = {
   phones: ["+48 572 763 792"],
   emails: ["info@radomuniversity.pl", "international@radomuniversity.pl"],
-  address: ["ul. Biznesowa, 26-612 Radom, Polonya"],
+  address: ["ul. Biznesowa, 26-612 Radom, Poland"],
 };
 
 const socialLinks = [

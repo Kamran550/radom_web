@@ -8,14 +8,14 @@ import { useTranslations } from "next-intl";
 
 export default function ContactMap() {
   const t = useTranslations("contact.map");
-  // Google Maps embed URL for Jurija Gagarina 12, 11070, Beograd, Radom
+  // Google Maps embed: ul. Biznesowa, 26-612 Radom
   const mapEmbedUrl =
-    "https://maps.google.com/maps?q=Jacka+Malczewskiego+29,+26-600,+Radom,+Poland&t=&z=15&ie=UTF8&iwloc=&output=embed";
+    "https://maps.google.com/maps?q=ul.+Biznesowa,+26-612+Radom,+Poland&t=&z=15&ie=UTF8&iwloc=&output=embed";
 
   const address = {
     full: "ul. Biznesowa, 26-612 Radom, Poland",
     googleMapsUrl:
-      "https://www.google.com/maps/place/Jacka+Malczewskiego+29,+26-600+Radom,+Poland",
+      "https://www.google.com/maps/search/?api=1&query=ul.+Biznesowa,+26-612+Radom,+Poland",
   };
 
   return (

@@ -43,8 +43,8 @@ export function UniversityJsonLd() {
     telephone: "+48739471622",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Jacka Malczewskiego 29",
-      postalCode: "26-600",
+      streetAddress: "ul. Biznesowa",
+      postalCode: "26-612",
       addressLocality: "Radom",
       addressCountry: "PL",
     },

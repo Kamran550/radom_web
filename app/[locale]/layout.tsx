@@ -9,6 +9,36 @@ import { SeoJsonLd } from "@/components/seo/JsonLd";
 import { TopLoader } from "@/components/ui/TopLoader";
 import { SITE_NAME } from "@/lib/seo";
 import type { Metadata } from "next";
+import { Geist, Geist_Mono, Fraunces, IBM_Plex_Mono, Inter } from "next/font/google";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  weight: ["300", "600", "700"],
+  style: ["normal", "italic"],
+});
+
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-ibm-plex-mono",
+  subsets: ["latin"],
+  weight: ["500"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+});
 
 // Hər dil üçün default SEO məlumatları (messages/*.json -> metadata).
 // Canonical və hreflang hər səhifənin öz generateMetadata funksiyasında təyin olunur,
@@ -77,14 +107,21 @@ export default async function LocaleLayout({
   const messages = await getMessages({ locale });
 
   return (
-    <NextIntlClientProvider messages={messages}>
-      <SeoJsonLd />
-      <Suspense fallback={null}>
-        <TopLoader />
-      </Suspense>
-      <NavbarDemo />
-      {children}
-      <Footer />
-    </NextIntlClientProvider>
+    <html lang={locale} suppressHydrationWarning>
+      <body
+        suppressHydrationWarning
+        className={`${geistSans.variable} ${geistMono.variable} ${fraunces.variable} ${ibmPlexMono.variable} ${inter.variable} antialiased`}
+      >
+        <NextIntlClientProvider messages={messages}>
+          <SeoJsonLd />
+          <Suspense fallback={null}>
+            <TopLoader />
+          </Suspense>
+          <NavbarDemo />
+          {children}
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
   );
 }
