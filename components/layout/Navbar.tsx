@@ -13,7 +13,7 @@ const locales = [
   { code: "ru", label: "RU" },
 ] as const;
 
-const TOP_BAR_PHONE = "+48 739 47 16 22";
+const TOP_BAR_PHONE = "+48 572 763 792";
 const TOP_BAR_EMAIL = "rectorate@radomuniversity.pl";
 
 export function NavbarDemo() {

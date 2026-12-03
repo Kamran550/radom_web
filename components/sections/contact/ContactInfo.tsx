@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 const contactInfo = {
   phone: {
     primary: "+48 7 39 471 622",
-    secondary: "+48 739 47 16 22",
+    secondary: "+48 572 763 792",
     hours: "Mon-Fri: 9:00 AM - 6:00 PM",
   },
   email: {
@@ -79,7 +79,9 @@ const cards = [
     content: (
       <div className="text-slate-600 text-sm space-y-1">
         <p>{contactInfo.address.city}</p>
-        <p className="font-semibold text-[#0F172A]">{contactInfo.address.country}</p>
+        <p className="font-semibold text-[#0F172A]">
+          {contactInfo.address.country}
+        </p>
       </div>
     ),
   },

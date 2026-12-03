@@ -6,9 +6,8 @@ import { useTranslations } from "next-intl";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
 import "./footer.css"
 
-
 const contactInfo = {
-  phones: ["+48 739 47 16 22"],
+  phones: ["+48 572 763 792"],
   emails: ["info@radomuniversity.pl", "international@radomuniversity.pl"],
   address: ["ul. Biznesowa, 26-612 Radom, Polonya"],
 };
